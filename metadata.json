@@ -1,0 +1,6 @@
+{
+  "name": "Beaver Whacker",
+  "description": "An interactive 3x3 Whack-a-Beaver arcade game with popping animations, custom mallet cursors, sounds, and score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

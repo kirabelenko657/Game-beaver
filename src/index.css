@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Outfit", sans-serif;
+}
+
+/* Custom retro glowing text effect */
+.arcade-glow {
+  text-shadow: 0 0 10px rgba(16, 185, 129, 0.5), 0 0 2px rgba(16, 185, 129, 0.8);
+}
+
+.arcade-glow-yellow {
+  text-shadow: 0 0 10px rgba(245, 158, 11, 0.5), 0 0 2px rgba(245, 158, 11, 0.8);
+}
+
+.arcade-glow-red {
+  text-shadow: 0 0 10px rgba(239, 68, 68, 0.5), 0 0 2px rgba(239, 68, 68, 0.8);
+}
